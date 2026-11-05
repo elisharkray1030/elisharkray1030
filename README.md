@@ -41,12 +41,6 @@ voucher, and Octopus settlement with a full end-of-day export.
 
 ---
 
-## Toolbox
-
-`Python` · `Flask` · `SQLite` · `Docker` · `Kotlin` · `Shell` · `C` · `Git` · `pytest` / `mypy` / `ruff` · `Playwright`
-
----
-
 ## Let's Connect
 
 [LinkedIn](https://www.linkedin.com/in/elijah-rey-delgado) · [Email](mailto:delgadoelijahrey@gmail.com)
